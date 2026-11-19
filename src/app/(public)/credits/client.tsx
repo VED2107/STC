@@ -50,7 +50,7 @@ const DEVELOPER = {
   title: "Sole Developer, System Architect & Full Stack Engineer",
   phone: "7228000812",
   email: "VEDCHAUHAN2107@GMAIL.COM",
-  portfolio: "https://ved.exe.snowbros.me/",
+  portfolio: "https://ved.snowbros.me/",
   github: "https://github.com/VED2107",
   linkedin: "https://www.linkedin.com/in/ved-chauhan2107/",
   instagram: "https://www.instagram.com/_v_e_d_2107/",
